@@ -2,6 +2,9 @@
 
 Página web estática estructurada con **HTML5 semántico** y **CSS3 responsivo**, desarrollada por **Di Mauro Vergara** para la unidad curricular **Inteligencia Artificial** de la UNETI.
 
+- **Sitio desplegado en Vercel:** https://museo-retro-html5-sd2.vercel.app
+- **Repositorio en GitHub:** https://github.com/balthazar55/museo-retro-html5-sd2
+
 ## Estructura del proyecto
 
 ```text
