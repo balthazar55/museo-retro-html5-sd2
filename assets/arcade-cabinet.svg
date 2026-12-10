@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="Ilustración vectorial de máquina arcade clásica">
+  <defs>
+    <linearGradient id="bgArcade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="cabinetGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="14" fill="url(#bgArcade)" />
+  <circle cx="48" cy="44" r="2" fill="#38bdf8" opacity="0.8" />
+  <circle cx="110" cy="82" r="1.8" fill="#fbbf24" opacity="0.7" />
+  <circle cx="388" cy="52" r="2.2" fill="#38bdf8" opacity="0.8" />
+  <circle cx="430" cy="128" r="1.8" fill="#f472b6" opacity="0.7" />
+  <circle cx="72" cy="230" r="2" fill="#a78bfa" opacity="0.6" />
+  <circle cx="412" cy="235" r="2.2" fill="#38bdf8" opacity="0.6" />
+
+  <!-- Silueta de cabina arcade -->
+  <path d="M150 26 L330 26 L342 66 L326 88 L326 176 L354 202 L346 278 L134 278 L126 202 L154 176 L154 88 L138 66 Z" fill="url(#cabinetGrad)" stroke="#38bdf8" stroke-width="3" />
+  <!-- Marquesina superior -->
+  <rect x="158" y="34" width="164" height="30" rx="4" fill="#fbbf24" />
+  <text x="240" y="54" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#0b1020">RETRO ARCADE</text>
+
+  <!-- Pantalla CRT -->
+  <rect x="166" y="76" width="148" height="100" rx="10" fill="#020617" stroke="#64748b" stroke-width="4" />
+  <rect x="174" y="84" width="132" height="84" rx="6" fill="#061224" />
+  <!-- Nave y bloques pixelados en pantalla -->
+  <rect x="190" y="96" width="14" height="10" fill="#f43f5e" />
+  <rect x="214" y="96" width="14" height="10" fill="#fbbf24" />
+  <rect x="238" y="96" width="14" height="10" fill="#38bdf8" />
+  <rect x="262" y="96" width="14" height="10" fill="#34d399" />
+  <rect x="284" y="96" width="10" height="10" fill="#a78bfa" />
+  <polygon points="240,136 228,156 252,156" fill="#38bdf8" />
+  <rect x="238" y="116" width="4" height="12" fill="#fbbf24" />
+
+  <!-- Panel de controles -->
+  <polygon points="154,182 326,182 346,204 134,204" fill="#334155" stroke="#38bdf8" stroke-width="2" />
+  <rect x="178" y="189" width="22" height="8" rx="4" fill="#0f172a" />
+  <line x1="189" y1="173" x2="189" y2="192" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round" />
+  <circle cx="189" cy="170" r="8" fill="#ef4444" />
+  <circle cx="268" cy="192" r="6" fill="#fbbf24" />
+  <circle cx="288" cy="189" r="6" fill="#38bdf8" />
+  <circle cx="308" cy="193" r="6" fill="#34d399" />
+
+  <!-- Ranura de monedas -->
+  <rect x="208" y="220" width="64" height="44" rx="4" fill="#0b1020" stroke="#475569" stroke-width="2" />
+  <rect x="220" y="230" width="14" height="22" rx="2" fill="#ef4444" />
+  <rect x="246" y="230" width="14" height="22" rx="2" fill="#ef4444" />
+</svg>

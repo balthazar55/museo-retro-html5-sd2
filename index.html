@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Museo Digital de Videojuegos Retro: página web básica estructurada con HTML5 semántico para la Evaluación 2 de Inteligencia Artificial (UNETI)."
+    />
+    <title>Museo Digital de Videojuegos Retro — Evaluación 2 HTML5</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="inicio">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <p class="academic-badge">UNETI · Inteligencia Artificial · Evaluación 2 (SD2)</p>
+        <h1>Museo Digital de Videojuegos Retro</h1>
+        <p class="header-subtitle">
+          Recorrido histórico, técnico y multimedia por las consolas y arcades que marcaron el inicio de la industria del videojuego, estructurado con HTML5 semántico.
+        </p>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#consolas">Consolas y Arcades</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#multimedia">Audio y Curiosidades</a></li>
+            <li><a href="#recursos">Recursos HTML5</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal" class="container layout-grid">
+      <div class="main-column">
+        <section id="historia" class="card-section" aria-labelledby="titulo-historia">
+          <h2 id="titulo-historia">1. Breve Historia de la Era Clásica</h2>
+          <p>
+            Desde los primeros gabinetes electromecánicos hasta la consolidación del entretenimiento doméstico, los videojuegos retro sentaron las bases de la interacción humano-computadora, los gráficos en tiempo real y el diseño de sistemas digitales con memoria limitada.
+          </p>
+          <ol class="timeline-list">
+            <li>
+              <strong>Década de 1970 — Nacimiento del Arcade:</strong> los salones recreativos popularizaron juegos como <em>Pong</em> y <em>Space Invaders</em>, impulsando pantallas CRT vectoriales y rasterizadas.
+            </li>
+            <li>
+              <strong>Década de 1980 — Revolución de los 8 bits:</strong> tras la crisis de 1983, consolas domésticas con cartuchos intercambiables llevaron los juegos de plataformas y aventura a millones de hogares.
+            </li>
+            <li>
+              <strong>Principios de 1990 — Madurez de los 16 bits:</strong> procesadores dedicados para gráficos y audio permitieron desplazamientos paralelos (<em>parallax</em>), paletas amplias y bandas sonoras memorables.
+            </li>
+            <li>
+              <strong>Mediados de 1990 — Salto al 3D y medios ópticos:</strong> el CD-ROM reemplazó gradualmente al cartucho y dio paso a polígonos texturizados y mundos tridimensionales.
+            </li>
+            <li>
+              <strong>Actualidad — Preservación Digital:</strong> museos virtuales, emuladores y estándares web abiertos como HTML5 mantienen vivo este patrimonio cultural para nuevas generaciones.
+            </li>
+          </ol>
+        </section>
+
+        <section id="consolas" class="card-section" aria-labelledby="titulo-consolas">
+          <h2 id="titulo-consolas">2. Piezas Emblemáticas de la Colección</h2>
+
+          <div class="cards-grid">
+            <article class="item-card">
+              <h3>Máquinas Arcade Clásicas</h3>
+              <p class="era-tag">Época destacada: <time datetime="1978">1978</time> – <time datetime="1992">1992</time></p>
+              <p>
+                Diseñadas con hardware dedicado para un único título, priorizaban partidas rápidas, controles robustos de palanca y retos de puntuación alta.
+              </p>
+              <ul>
+                <li>Monitores CRT de alta luminosidad en formato vertical u horizontal.</li>
+                <li>Placas PCB especializadas con coprocesadores de sonido FM y PCM.</li>
+                <li>Experiencia social presencial en salones recreativos.</li>
+              </ul>
+            </article>
+
+            <article class="item-card">
+              <h3>Consolas Domésticas de 8 y 16 bits</h3>
+              <p class="era-tag">Época destacada: <time datetime="1983">1983</time> – <time datetime="1995">1995</time></p>
+              <p>
+                Introdujeron la cruceta direccional (<em>D-Pad</em>), el almacenamiento en cartuchos ROM con guardado por batería y franquicias narrativas extensas.
+              </p>
+              <ul>
+                <li>Arquitecturas basadas en procesadores MOS 6502, Zilog Z80 y Motorola 68000.</li>
+                <li>Chips gráficos dedicados para <em>sprites</em> y fondos en mosaico (<em>tiles</em>).</li>
+                <li>Compatibilidad directa con televisores domésticos.</li>
+              </ul>
+            </article>
+
+            <article class="item-card">
+              <h3>Consolas Portátiles de Bolsillo</h3>
+              <p class="era-tag">Época destacada: <time datetime="1989">1989</time> – <time datetime="2001">2001</time></p>
+              <p>
+                Priorizaron la autonomía energética sobre la potencia bruta mediante pantallas LCD monocromáticas o reflectivas de bajo consumo.
+              </p>
+              <ul>
+                <li>Funcionamiento prolongado con pilas AA estándar.</li>
+                <li>Cable enlace para partidas multijugador locales.</li>
+                <li>Catálogos icónicos de rompecabezas, rol y plataformas portátiles.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Comparativa técnica resumida por generación clásica</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Generación / Formato</th>
+                  <th scope="col">Periodo</th>
+                  <th scope="col">Medio de almacenamiento</th>
+                  <th scope="col">Género representativo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Arcade Edad de Oro</td>
+                  <td>1978 – 1985</td>
+                  <td>Memoria EPROM en placa PCB</td>
+                  <td>Matamarcianos y laberintos</td>
+                </tr>
+                <tr>
+                  <td>Consolas de 8 bits</td>
+                  <td>1983 – 1990</td>
+                  <td>Cartucho ROM</td>
+                  <td>Plataformas 2D y aventura</td>
+                </tr>
+                <tr>
+                  <td>Portátiles Dot-Matrix</td>
+                  <td>1989 – 1998</td>
+                  <td>Mini cartucho ROM</td>
+                  <td>Puzles y RPG por turnos</td>
+                </tr>
+                <tr>
+                  <td>Consolas de 16 bits</td>
+                  <td>1989 – 1995</td>
+                  <td>Cartucho de alta capacidad</td>
+                  <td>Acción, lucha y RPG</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="galeria" class="card-section" aria-labelledby="titulo-galeria">
+          <h2 id="titulo-galeria">3. Galería Ilustrada del Museo</h2>
+          <p>
+            Cada pieza está representada mediante elementos semánticos <code>&lt;figure&gt;</code> y <code>&lt;figcaption&gt;</code> con texto alternativo descriptivo para garantizar la accesibilidad web.
+          </p>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img
+                src="assets/arcade-cabinet.svg"
+                alt="Ilustración de una cabina arcade retro con pantalla CRT, palanca roja y botones de colores"
+                width="480"
+                height="300"
+              />
+              <figcaption>Cabina Arcade clásica con monitor CRT y panel de control de seis botones.</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="assets/consola-8bit.svg"
+                alt="Ilustración de una consola doméstica de 8 bits gris con cartucho y control rectangular con cruceta"
+                width="480"
+                height="300"
+              />
+              <figcaption>Sistema doméstico de 8 bits acompañado de su control clásico y cartucho.</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="assets/portatil-retro.svg"
+                alt="Ilustración de una consola portátil clásica con pantalla LCD verde, cruceta y botones A y B"
+                width="480"
+                height="300"
+              />
+              <figcaption>Consola portátil monocromática de bolsillo de finales de los años ochenta.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="multimedia" class="card-section" aria-labelledby="titulo-multimedia">
+          <h2 id="titulo-multimedia">4. Experiencia Sonora y Curiosidades Interactivas</h2>
+          <p>
+            Las consolas clásicas sintetizaban melodías en tiempo real mediante ondas cuadradas, triangulares y de ruido blanco (sonido <em>chiptune</em>). Escucha esta secuencia de demostración integrada con la etiqueta nativa <code>&lt;audio&gt;</code> de HTML5:
+          </p>
+
+          <div class="audio-box">
+            <p class="audio-title">Pista de demostración: Fanfarria Chiptune 8-bit (síntesis de onda cuadrada)</p>
+            <audio controls preload="metadata">
+              <source src="assets/chiptune-intro.wav" type="audio/wav" />
+              Tu navegador no soporta la reproducción de audio HTML5. Puedes descargar la pista en
+              <a href="assets/chiptune-intro.wav">chiptune-intro.wav</a>.
+            </audio>
+          </div>
+
+          <div class="details-group">
+            <details>
+              <summary>¿Cómo cabía un mundo entero en apenas 40 kilobytes?</summary>
+              <p>
+                Los programadores reutilizaban mosaicos gráficos (<em>tiles</em>) y espejaban <em>sprites</em> en memoria para ahorrar cada byte disponible en los cartuchos de 8 bits.
+              </p>
+            </details>
+            <details>
+              <summary>¿Por qué los juegos arcade tenían dificultad creciente tan rápida?</summary>
+              <p>
+                El diseño estaba orientado a sesiones breves de 3 a 5 minutos para mantener la rotación de jugadores en los salones recreativos y premiar la destreza y memorización de patrones.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué aporta HTML5 semántico a un museo digital como este?</summary>
+              <p>
+                Etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;figure&gt;</code> y <code>&lt;footer&gt;</code> permiten que lectores de pantalla y buscadores comprendan la jerarquía real del contenido sin depender de JavaScript.
+              </p>
+            </details>
+          </div>
+        </section>
+
+        <section id="recursos" class="card-section" aria-labelledby="titulo-recursos">
+          <h2 id="titulo-recursos">5. Recursos de Aprendizaje HTML5 y Preservación</h2>
+          <p>
+            Para profundizar en las etiquetas semánticas empleadas en este sitio y explorar archivos históricos de consolas clásicas, consulta las siguientes fuentes oficiales:
+          </p>
+          <nav aria-label="Enlaces externos recomendados">
+            <ul class="resource-links">
+              <li>
+                <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">
+                  W3Schools — Tutorial de HTML5
+                </a>
+                (guía interactiva de etiquetas, tablas, multimedia y formularios).
+              </li>
+              <li>
+                <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+                  MDN Web Docs — Documentación oficial de HTML
+                </a>
+                (referencia técnica estándar de elementos semánticos y accesibilidad).
+              </li>
+              <li>
+                <a href="https://archive.org/details/consolelivingroom" target="_blank" rel="noopener noreferrer">
+                  Internet Archive — Console Living Room
+                </a>
+                (colección pública dedicada a la preservación histórica de consolas clásicas).
+              </li>
+            </ul>
+          </nav>
+        </section>
+      </div>
+
+      <aside class="sidebar-column" aria-label="Curiosidades del museo">
+        <div class="aside-card">
+          <h2>¿Sabías qué?</h2>
+          <p>
+            El primer videojuego considerado masivo en salones recreativos, <em>Pong</em> (1972), no utilizaba un microprocesador ni software ejecutable: estaba construido íntegramente con circuitos integrados de lógica discreta.
+          </p>
+          <hr />
+          <h3>Ficha técnica de esta web</h3>
+          <ul>
+            <li><strong>Estándar:</strong> HTML5 semántico válido.</li>
+            <li><strong>Estilos:</strong> CSS3 puro, sin frameworks externos.</li>
+            <li><strong>Interactividad nativa:</strong> etiquetas <code>&lt;details&gt;</code> y <code>&lt;audio&gt;</code> sin JavaScript.</li>
+            <li><strong>Accesibilidad:</strong> enlace de salto, atributos <code>alt</code>, <code>scope</code> y contraste alto.</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>Museo Digital de Videojuegos Retro</strong> · Desarrollado por <strong>Di Mauro Vergara</strong> · UNETI — Inteligencia Artificial (Sesión Didáctica 2: Introducción a HTML5).
+        </p>
+        <address>
+          Contacto académico: <a href="mailto:contacto@museoretro-uneti.example">contacto@museoretro-uneti.example</a>
+        </address>
+        <p class="back-top"><a href="#inicio">Volver arriba</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
